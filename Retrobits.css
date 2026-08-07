@@ -1,0 +1,732 @@
+/*=========================
+      RETROBITS CSS
+==========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+}
+
+/*=========================
+        HEADER
+==========================*/
+
+header{
+    background:linear-gradient(90deg,#0b1120,#1e3a8a,#0b1120);
+    text-align:center;
+    padding:35px;
+    box-shadow:0 0 20px rgba(0,195,255,.4);
+}
+
+header h1{
+    font-size:50px;
+    color:#38bdf8;
+    letter-spacing:3px;
+    animation:titulo 1.2s;
+}
+
+header p{
+    margin-top:10px;
+    color:#cbd5e1;
+    font-size:18px;
+}
+
+/*=========================
+      NAVEGACIÓN
+==========================*/
+
+nav{
+    background:#111827;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav li{
+    margin:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:12px 24px;
+    border-radius:10px;
+    transition:.4s;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:#38bdf8;
+    color:black;
+    transform:translateY(-5px);
+    box-shadow:
+    0 0 10px #38bdf8,
+    0 0 20px #38bdf8,
+    0 0 40px #38bdf8;
+}
+
+/*=========================
+        BANNER
+==========================*/
+
+.banner{
+    width:50%;
+    margin:45px auto;
+    overflow:hidden;
+    border-radius:50px;
+    box-shadow:0 0 30px rgba(0,195,255,.4);
+    animation:zoom 1.2s;
+}
+
+.banner img{
+    width:100%;
+    height: 100%;
+    display:block;
+}
+
+/*=========================
+       SECCIONES
+==========================*/
+
+section{
+    width:90%;
+    margin:40px auto;
+}
+
+section h2{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:20px;
+    font-size:34px;
+}
+
+section p{
+    text-align:justify;
+    font-size:18px;
+    color:#e2e8f0;
+}
+
+/*=========================
+      CONTENEDORES
+==========================*/
+
+.contenedor{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+/*=========================
+        TARJETAS
+==========================*/
+
+.card{
+    width:320px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(8px);
+    border-radius:18px;
+    overflow:hidden;
+    transition:.5s;
+    box-shadow:0 0 15px rgba(0,0,0,.5);
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 0 25px #38bdf8;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.card:hover img{
+    transform:scale(1.08);
+}
+
+.card h3{
+    text-align:center;
+    color:#38bdf8;
+    margin:15px 0;
+}
+
+.card p{
+    padding:0 18px;
+    font-size:16px;
+}
+
+.card a{
+    display:block;
+    width:140px;
+    margin:20px auto;
+    padding:10px;
+    text-align:center;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.4s;
+}
+
+.card a:hover{
+    background:#38bdf8;
+    color:black;
+    letter-spacing:1px;
+    transform:scale(1.05);
+}
+
+/*=========================
+        FOOTER
+==========================*/
+
+footer{
+    background:#111827;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+    border-top:2px solid #38bdf8;
+}
+
+footer p{
+    color:#cbd5e1;
+}
+
+/*=========================
+      ANIMACIONES
+==========================*/
+
+@keyframes titulo{
+
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes zoom{
+
+from{
+opacity:0;
+transform:scale(.9);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+
+
+
+
+
+
+/*=========================
+     LÍNEA DEL TIEMPO
+=========================*/
+
+.linea{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:30px;
+}
+
+.evento{
+    width:180px;
+    background:#1e293b;
+    border-left:5px solid #38bdf8;
+    border-radius:12px;
+    padding:20px;
+    text-align:center;
+    transition:.4s;
+    animation:subir .8s;
+}
+
+.evento:hover{
+    transform:translateY(-8px);
+    background:#2563eb;
+    box-shadow:0 0 20px #38bdf8;
+}
+
+.evento h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.evento:hover h3{
+    color:white;
+}
+
+/*=========================
+         TABLAS
+=========================*/
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:30px;
+    background:#1e293b;
+    overflow:hidden;
+    border-radius:12px;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #334155;
+}
+
+tr{
+    transition:.3s;
+}
+
+tr:hover{
+    background:#334155;
+}
+
+/*=========================
+          VIDEO
+=========================*/
+
+.video{
+    display:flex;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.video iframe{
+    width:90%;
+    max-width:900px;
+    height:500px;
+    border:none;
+    border-radius:15px;
+    box-shadow:0 0 25px rgba(56,189,248,.5);
+}
+
+/*=========================
+      LISTAS
+=========================*/
+
+.card ul{
+    margin:15px 30px;
+}
+
+.card li{
+    margin:8px 0;
+    color:#e2e8f0;
+}
+
+/*=========================
+    SCROLL PERSONALIZADO
+=========================*/
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#38bdf8;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#60d9ff;
+}
+
+/*=========================
+     EFECTO EN TÍTULOS
+=========================*/
+
+h2{
+    position:relative;
+}
+
+h2::after{
+    content:"";
+    width:80px;
+    height:4px;
+    background:#38bdf8;
+    display:block;
+    margin:10px auto;
+    border-radius:20px;
+}
+
+/*=========================
+   ANIMACIÓN DE TARJETAS
+=========================*/
+
+.card{
+    animation:aparecer 1s;
+}
+
+@keyframes aparecer{
+
+from{
+    opacity:0;
+    transform:translateY(40px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
+
+@keyframes subir{
+
+from{
+    opacity:0;
+    transform:translateY(30px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
+
+/*=========================
+      BOTÓN PULSANTE
+=========================*/
+
+.card a{
+    animation:pulso 2s infinite;
+}
+
+@keyframes pulso{
+
+0%{
+    box-shadow:0 0 0 0 rgba(56,189,248,.7);
+}
+
+70%{
+    box-shadow:0 0 0 15px rgba(56,189,248,0);
+}
+
+100%{
+    box-shadow:0 0 0 0 rgba(56,189,248,0);
+}
+
+}
+
+
+
+
+/*=========================
+      RESPONSIVE
+=========================*/
+
+@media (max-width:900px){
+
+header h1{
+    font-size:35px;
+}
+
+nav ul{
+    flex-direction:column;
+    align-items:center;
+}
+
+.contenedor{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card{
+    width:90%;
+}
+
+.video iframe{
+    width:100%;
+    height:300px;
+}
+
+table{
+    font-size:14px;
+}
+
+}
+
+/*=========================
+      EFECTOS GLASS
+=========================*/
+
+.card{
+    border:1px solid rgba(255,255,255,.15);
+}
+
+.card:hover{
+    border:1px solid #38bdf8;
+}
+
+/*=========================
+      IMÁGENES
+=========================*/
+
+img{
+    max-width:100%;
+}
+
+.banner img{
+    transition:.8s;
+}
+
+.banner img:hover{
+    transform:scale(1.03);
+}
+
+/*=========================
+      SECCIONES
+=========================*/
+
+section{
+    animation:fade 1s;
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/*=========================
+      LOGO
+=========================*/
+
+header h1:hover{
+
+color:white;
+
+text-shadow:
+0 0 10px #38bdf8,
+0 0 20px #38bdf8,
+0 0 40px #38bdf8;
+
+transition:.5s;
+
+}
+
+/*=========================
+      ENLACES
+=========================*/
+
+a{
+
+transition:.3s;
+
+}
+
+/*=========================
+      SOMBRAS
+=========================*/
+
+.card,
+.banner,
+table,
+iframe{
+
+box-shadow:0 10px 25px rgba(0,0,0,.5);
+
+}
+
+/*=========================
+      FONDO DEGRADADO
+=========================*/
+
+body{
+
+background:
+linear-gradient(rgba(10,15,35,.92),rgba(10,15,35,.92)),
+url("../img/fondo.jpg");
+
+background-size:cover;
+background-attachment:fixed;
+background-position:center;
+
+}
+
+/*=========================
+      SEPARADOR
+=========================*/
+
+hr{
+
+border:none;
+height:2px;
+background:#38bdf8;
+margin:40px auto;
+width:70%;
+
+}
+
+/*=========================
+      TABLAS
+=========================*/
+
+th{
+
+letter-spacing:1px;
+
+}
+
+td{
+
+color:#e2e8f0;
+
+}
+
+/*=========================
+      FOOTER
+=========================*/
+
+footer{
+
+transition:.5s;
+
+}
+
+footer:hover{
+
+background:#0f172a;
+
+}
+
+/*=========================
+      TARJETAS
+=========================*/
+
+.card h3{
+
+transition:.3s;
+
+}
+
+.card:hover h3{
+
+color:white;
+
+}
+
+/*=========================
+      PÁRRAFOS
+=========================*/
+
+.card p{
+
+margin-bottom:15px;
+
+}
+
+/*=========================
+      FIN
+=========================*/
+
+
+
+/*=========================
+        FORMULARIO
+=========================*/
+
+.formulario{
+    max-width:700px;
+    margin:40px auto;
+    background:rgba(255,255,255,.08);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 20px rgba(56,189,248,.3);
+}
+
+.formulario label{
+    display:block;
+    margin:15px 0 8px;
+    font-weight:bold;
+}
+
+.formulario input,
+.formulario textarea{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#1e293b;
+    color:white;
+    outline:none;
+    transition:.3s;
+}
+
+.formulario input:focus,
+.formulario textarea:focus{
+    box-shadow:0 0 15px #38bdf8;
+}
+
+.formulario button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    transition:.4s;
+    margin-right:10px;
+}
+
+.formulario button:hover{
+    background:#38bdf8;
+    color:black;
+    transform:translateY(-5px);
+    box-shadow:
+    0 0 10px #38bdf8,
+    0 0 20px #38bdf8,
+    0 0 40px #38bdf8;
+}
